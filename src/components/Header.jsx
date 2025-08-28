@@ -21,7 +21,7 @@ export default function Header() {
                                 <Link className="nav-link active" to='/portfolio'>Portfolio</Link>
                             </li>
                             <li className="nav-item">
-                                <Link className="nav-link active" to='/services'>Services</Link>
+                                <Link className="nav-link active" to='/services'>Api</Link>
                             </li>
                             <li className="nav-item">
                                 <Link className="nav-link active" to='/practice'>Practice</Link>

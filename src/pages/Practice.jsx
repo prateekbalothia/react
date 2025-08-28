@@ -5,7 +5,7 @@ import Prop from '../components/practice/prop'
 import Wrapper from '../components/practice/wrapper'
 import Textfields from '../components/practice/txtfield'
 import Formhndl from '../components/practice/Formhndl';
-import Formlocal from '../components/practice/Formlocal';
+import CollegeData from '../components/practice/Collegedata/CollegeData'
 
 
 export default function Practice() {
@@ -37,6 +37,7 @@ export default function Practice() {
             </Wrapper>
             <Textfields />
             <Formhndl/>
+            <CollegeData />
             {/* <Formlocal/> */}
         </>
     )
